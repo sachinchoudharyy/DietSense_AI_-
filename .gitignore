@@ -1,0 +1,18 @@
+# Python
+backend/env/
+__pycache__/
+*.pyc
+
+# Node / React
+frontend/node_modules/
+
+# Environment variables
+.env
+
+# Data artifacts
+data/faiss_index/
+data/processed/
+
+# OS files
+.DS_Store
+Thumbs.db
